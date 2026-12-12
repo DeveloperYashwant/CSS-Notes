@@ -1,0 +1,442 @@
+Session 3-BOX MODEL
+
+1. WHAT IS CSS BOX MODEL?
+
+CSS Box Model is used to understand
+how HTML elements occupy space on a webpage.
+
+Every HTML element is treated as a box.
+
+The CSS Box Model contains four parts:
+
+1. Content
+2. Padding
+3. Border
+4. Margin
+
+
+2. CSS BOX MODEL STRUCTURE
+
+        +---------------------------+
+        |          MARGIN           |
+        |   +-------------------+   |
+        |   |      BORDER      |   |
+        |   |  +-------------+  |   |
+        |   |  |   PADDING   |  |   |
+        |   |  | +---------+ |  |   |
+        |   |  | | CONTENT | |  |   |
+        |   |  | +---------+ |  |   |
+        |   |  +-------------+  |   |
+        |   +-------------------+   |
+        +---------------------------+
+
+
+3. CONTENT
+
+Content is the actual information
+inside an HTML element.
+
+Example:
+
+<div class="box">
+    Hello Students
+</div>
+
+CSS:
+
+.box {
+    width: 200px;
+    height: 100px;
+}
+
+
+4. PADDING
+
+Padding is the space between
+content and border.
+
+Syntax:
+
+padding: 20px;
+
+Example:
+
+.box {
+    padding: 20px;
+}
+
+Types of Padding:
+
+padding-top
+padding-bottom
+padding-left
+padding-right
+
+Example:
+
+.box {
+    padding-top: 10px;
+    padding-bottom: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+5. MARGIN
+
+Margin is the space outside the border.
+
+Syntax:
+
+margin: 20px;
+
+Example:
+
+.box {
+    margin: 30px;
+}
+
+Types of Margin:
+
+margin-top
+margin-bottom
+margin-left
+margin-right
+
+Example:
+
+.box {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+Center Alignment:
+
+.box {
+    width: 300px;
+    margin: auto;
+}
+
+
+6. BORDER
+
+The border property creates
+a boundary around an element.
+
+Syntax:
+
+border: 2px solid black;
+
+Border Properties:
+
+border-width
+border-style
+border-color
+
+Border Styles:
+
+solid
+dotted
+dashed
+double
+none
+
+Example:
+
+.box {
+    border: 2px solid blue;
+}
+
+
+7. BORDER RADIUS
+
+The border-radius property is used
+to create rounded corners.
+
+Example:
+
+.box {
+    border-radius: 10px;
+}
+
+For a circular image:
+
+img {
+    border-radius: 50%;
+}
+
+
+8. WIDTH AND HEIGHT
+
+Width controls the horizontal size.
+
+Height controls the vertical size.
+
+Example:
+
+.box {
+    width: 300px;
+    height: 200px;
+}
+
+
+9. BOX SHADOW
+
+Box shadow adds shadow effects
+around an element.
+
+Syntax:
+
+box-shadow: horizontal vertical blur color;
+
+Example:
+
+.box {
+    box-shadow: 5px 5px 10px gray;
+}
+
+Explanation:
+
+5px = Horizontal shadow
+5px = Vertical shadow
+10px = Blur radius
+gray = Shadow color
+
+
+10. OUTLINE
+
+Outline creates a line outside
+the element's border.
+
+Example:
+
+.box {
+    outline: 2px solid red;
+    outline-offset: 5px;
+}
+
+Note:
+Outline does not take up layout space.
+
+
+11. BOX-SIZING
+
+The box-sizing property controls
+how width and height are calculated.
+
+Values:
+
+content-box
+border-box
+
+Example:
+
+* {
+    box-sizing: border-box;
+}
+
+Note:
+With border-box, the declared width
+and height include content, padding
+and border.
+
+
+12. DIFFERENCE BETWEEN MARGIN AND PADDING
+
+MARGIN:
+- Space outside the border.
+- Creates distance between elements.
+- Background does not extend into margin.
+
+PADDING:
+- Space inside the border.
+- Creates distance between content and border.
+- Background extends into padding.
+
+
+==================================================
+             PRACTICAL PROGRAM
+==================================================
+
+PROGRAM: STUDENT PROFILE CARD
+
+FILE 1: index.html
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Student Profile Card</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="student.jpg"
+             alt="Student Photo">
+
+        <h1>Rahul Patil</h1>
+
+        <h3>Web Development Student</h3>
+
+        <p>
+            I am learning HTML and CSS.
+            My goal is to become a
+            professional web developer.
+        </p>
+
+        <button>View Profile</button>
+
+    </div>
+
+</body>
+</html>
+
+
+FILE 2: style.css
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: #e8efff;
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    margin: 0;
+
+    padding: 40px;
+
+}
+
+.card {
+
+    background-color: white;
+
+    width: 320px;
+
+    margin: auto;
+
+    padding: 25px;
+
+    border: 2px solid #dddddd;
+
+    border-radius: 15px;
+
+    box-shadow: 5px 5px 15px gray;
+
+}
+
+.card img {
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    border: 3px solid blue;
+
+}
+
+.card h1 {
+
+    color: darkblue;
+
+}
+
+.card h3 {
+
+    color: green;
+
+}
+
+.card p {
+
+    color: #444444;
+
+    line-height: 1.6;
+
+}
+
+button {
+
+    background-color: blue;
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+==================================================
+                  HOMEWORK
+==================================================
+
+THEORY QUESTIONS:
+
+1. What is the CSS Box Model?
+2. Explain the four parts of Box Model.
+3. What is Padding?
+4. What is Margin?
+5. Differentiate Margin and Padding.
+6. Explain CSS Border.
+7. What is Border Radius?
+8. What is Box Shadow?
+9. What is Outline?
+10. Explain Box-Sizing.
+
+PRACTICAL ASSIGNMENT:
+
+Create a Student Profile Card.
+
+Requirements:
+
+1. Student Photo
+2. Student Name
+3. Course Name
+4. Student Description
+5. Card Width and Height
+6. Padding
+7. Margin
+8. Border
+9. Border Radius
+10. Box Shadow
+11. Button
+
+REAL-WORLD TASK:
+
+Create KRIYASH TECHNOLOGIES
+Course Cards.
+
+Create three cards:
+
+1. HTML & CSS
+2. Core Java
+3. Python Programming
+
+Each card must have:
+- Course Name
+- Course Description
+- Course Price
+- Enquire Now Button
+- Border Radius
+- Box Shadow
+- Proper Margin and Padding
